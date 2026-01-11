@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <color name="color_java">#F89820</color>
+    <color name="color_kotlin">#7F52FF</color>
+    <color name="color_python">#3776AB</color>
+    <color name="color_javascript">#F7DF1E</color>
+    <color name="color_cpp">#00599C</color>
+    <color name="color_php">#777BB4</color>
+    <color name="color_swift">#F05138</color>
+    <color name="color_dart">#0175C2</color>
+    <color name="color_go">#00ADD8</color>
+    <color name="color_sql">#F29111</color>
+    
+    <!-- Gradient Animation Colors -->
+    <color name="grad_start_1">#8E2DE2</color>
+    <color name="grad_end_1">#4A00E0</color>
+    <color name="grad_start_2">#00C9FF</color>
+    <color name="grad_end_2">#92FE9D</color>
+    <color name="grad_start_3">#FF416C</color>
+    <color name="grad_end_3">#FF4B2B</color>
+</resources>

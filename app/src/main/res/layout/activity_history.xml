@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".HistoryActivity">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:lineSpacingExtra="4dp"
+            android:text="Bahasa pemrograman pertama dibuat pada tahun 1843, ketika Ada Lovelace menerbitkan sebuah algoritma untuk menghitung urutan angka Bernoulli, yang dimaksudkan untuk dijalankan oleh Mesin Analitis Charles Babbage. Pada tahun 1940-an, komputer modern pertama yang ditenagai listrik diciptakan. Memori dan kecepatan komputer awal yang terbatas membuat bahasa pemrograman harus mendekati bahasa asli mesin. Baru pada tahun 1950-an bahasa pemrograman tingkat tinggi pertama muncul, seperti Fortran, COBOL, dan Lisp. Bahasa-bahasa ini memungkinkan pemrogram untuk menulis kode yang lebih abstrak dan lebih mudah dibaca dan dipahami. Pada tahun 1960-an dan 1970-an, banyak bahasa pemrograman yang masih digunakan sampai sekarang dikembangkan, seperti C, Pascal, dan Smalltalk. Tahun 1980-an dan 1990-an menyaksikan kebangkitan pemrograman berorientasi objek, dengan bahasa-bahasa seperti C++, Java, dan Python menjadi populer. Tahun 2000-an dan 2010-an ditandai dengan kebangkitan pengembangan web dan seluler, dengan bahasa-bahasa seperti JavaScript, Swift, dan Kotlin menjadi terkenal."
+            android:textSize="16sp" />
+
+    </LinearLayout>
+
+</ScrollView>
